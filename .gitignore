@@ -1,0 +1,9 @@
+build/
+.vscode/
+tests/mnt/
+tests/disk
+tests/disk2
+*.o
+*.a
+*.so
+__pycache__/
